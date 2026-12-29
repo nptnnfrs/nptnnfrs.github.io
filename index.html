@@ -1,399 +1,800 @@
+
 <!doctype html>
+
 <html lang="en">
+
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <meta name="description" content="NPTNNFRS — independent electronic music producer and artist from Argentina. BYE, EP 2026.">
-  <meta name="keywords" content="NPTNNFRS, BYE, electronic music, techno, experimental electronic, producer, Argentina">
-  <meta name="author" content="NPTNNFRS">
+<meta charset="utf-8">
 
-  <meta property="og:title" content="NPTNNFRS — BYE">
-  <meta property="og:description" content="Independent electronic music producer and artist. BYE — EP 2026.">
-  <meta property="og:image" content="eye-collage.webp">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>NPTNNFRS — BYE</title>
 
-  <style>
-    :root {
-      --bg: #f1eee6;
-      --fg: #211e1d;
-      --muted: #77716c;
-      --pink: #a87583;
-      --pink-soft: #a87583;
-      --line: #d8d1c7;
-    }
 
-    * {
-      box-sizing: border-box;
-    }
+<meta name="description" content="NPTNNFRS — independent electronic music producer and artist from Argentina. BYE, EP 2026.">
 
-    html {
-      scroll-behavior: smooth;
-    }
+<meta name="keywords" content="NPTNNFRS, BYE, electronic music, techno, experimental electronic, producer, Argentina">
 
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--fg);
-      font-family: "Roboto", "Futura", "Futura PT", Arial, sans-serif;
-      font-weight: 400;
-      letter-spacing: .02em;
-      line-height: 1.5;
-    }
+<meta name="author" content="NPTNNFRS">
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
 
-    a:hover {
-      color: var(--pink-soft);
-    }
 
-    .wrap {
-      width: min(1180px, calc(100% - 42px));
-      margin: auto;
-    }
+<meta property="og:title" content="NPTNNFRS — BYE">
 
-    header {
-      min-height: 92vh;
-      display: grid;
-      align-items: center;
-      padding: 30px 0 70px;
-    }
+<meta property="og:description" content="Independent electronic music producer and artist. BYE — EP 2026.">
 
-    .topline {
-      position: absolute;
-      top: 24px;
-      left: 0;
-      right: 0;
-      display: flex;
-      justify-content: space-between;
-      font-size: 11px;
-      text-transform: uppercase;
-      color: var(--pink-soft);
-      letter-spacing: .18em;
-    }
+<meta property="og:image" content="eye-collage.webp">
 
-    .hero {
-      display: grid;
-      grid-template-columns: 1fr 1.25fr;
-      gap: clamp(30px, 7vw, 100px);
-      align-items: center;
-    }
 
-    .eyewrap {
-      order: 2;
-      overflow: hidden;
-      aspect-ratio: 3 / 4;
-      background: var(--bg);
-    }
 
-    .eye {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      filter: saturate(.88) contrast(1.03);
-    }
+<title>NPTNNFRS — BYE</title>
 
-    .hero-copy {
-      order: 1;
-    }
 
-    .artist {
-      font-size: clamp(42px, 7vw, 92px);
-      line-height: .9;
-      letter-spacing: -.045em;
-      font-weight: 400;
-      margin: 0 0 25px;
-    }
 
-    .release {
-      color: var(--pink-soft);
-      font-size: 13px;
-      letter-spacing: .2em;
-      text-transform: uppercase;
-      margin-bottom: 10px;
-    }
+<style>
 
-    .title {
-      font-size: clamp(58px, 10vw, 132px);
-      line-height: .82;
-      letter-spacing: -.055em;
-      font-weight: 400;
-      margin: 0 0 34px;
-    }
+:root {
 
-    .meta {
-      color: var(--muted);
-      font-size: 13px;
-    }
+--bg: #f1eee6;
 
-    .section {
-      border-top: 1px solid var(--line);
-      padding: 80px 0;
-    }
+--fg: #211e1d;
 
-    .grid {
-      display: grid;
-      grid-template-columns: 170px 1fr;
-      gap: 50px;
-    }
+--muted: #77716c;
 
-    .label {
-      color: var(--pink-soft);
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: .18em;
-    }
+--pink: #a87583;
 
-    .tracks {
-      border-top: 1px solid var(--line);
-    }
+--pink-soft: #a87583;
 
-    .track {
-      display: grid;
-      grid-template-columns: 55px 1fr auto;
-      gap: 20px;
-      align-items: center;
-      min-height: 72px;
-      border-bottom: 1px solid var(--line);
-      font-size: 15px;
-    }
+--line: #d8d1c7;
 
-    .track-no {
-      color: var(--pink-soft);
-      font-size: 12px;
-    }
+}
 
-    .track-time {
-      color: #77716c;
-      font-size: 11px;
-    }
 
-    .about {
-      max-width: 700px;
-      font-size: clamp(20px, 2.6vw, 31px);
-      line-height: 1.25;
-      letter-spacing: -.015em;
-    }
 
-    .links {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 0;
-      border-top: 1px solid var(--line);
-    }
+* {
 
-    .link {
-      padding: 24px 0;
-      border-bottom: 1px solid var(--line);
-      color: var(--fg);
-      font-size: 12px;
-      letter-spacing: .14em;
-    }
+box-sizing: border-box;
 
-    .link:not(:last-child) {
-      margin-right: 30px;
-    }
+}
 
-    footer {
-      padding: 45px 0 35px;
-      display: flex;
-      justify-content: space-between;
-      color: #77716c;
-      font-size: 10px;
-      text-transform: uppercase;
-      letter-spacing: .13em;
-    }
 
-    @media (max-width: 760px) {
 
-      header {
-        min-height: auto;
-        padding: 90px 0 65px;
-      }
+html {
 
-      .topline {
-        position: static;
-        margin-bottom: 55px;
-      }
+scroll-behavior: smooth;
 
-      .hero {
-        grid-template-columns: 1fr;
-        gap: 42px;
-      }
+}
 
-      .eyewrap {
-        order: 1;
-        aspect-ratio: 3 / 4;
-      }
 
-      .hero-copy {
-        order: 2;
-      }
 
-      .grid {
-        grid-template-columns: 1fr;
-        gap: 28px;
-      }
+body {
 
-      .links {
-        grid-template-columns: 1fr 1fr;
-      }
+margin: 0;
 
-      .link:not(:last-child) {
-        margin-right: 0;
-      }
+background: var(--bg);
 
-      footer {
-        display: block;
-      }
+color: var(--fg);
 
-      footer span {
-        display: block;
-        margin-bottom: 10px;
-      }
+font-family: "Roboto", "Futura", "Futura PT", Arial, sans-serif;
 
-    }
+font-weight: 400;
 
-  </style>
+letter-spacing: .02em;
+
+line-height: 1.5;
+
+}
+
+
+
+a {
+
+color: inherit;
+
+text-decoration: none;
+
+}
+
+
+
+a:hover {
+
+color: var(--pink-soft);
+
+}
+
+
+
+.wrap {
+
+width: min(1180px, calc(100% - 42px));
+
+margin: auto;
+
+}
+
+
+
+header {
+
+min-height: 92vh;
+
+display: grid;
+
+align-items: center;
+
+padding: 30px 0 70px;
+
+}
+
+
+
+.topline {
+
+position: absolute;
+
+top: 24px;
+
+left: 0;
+
+right: 0;
+
+display: flex;
+
+justify-content: space-between;
+
+font-size: 11px;
+
+text-transform: uppercase;
+
+color: var(--pink-soft);
+
+letter-spacing: .18em;
+
+}
+
+
+
+.hero {
+
+display: grid;
+
+grid-template-columns: 1fr 1.25fr;
+
+gap: clamp(30px, 7vw, 100px);
+
+align-items: center;
+
+}
+
+
+
+.eyewrap {
+
+order: 2;
+
+overflow: hidden;
+
+aspect-ratio: 3 / 4;
+
+background: var(--bg);
+
+}
+
+
+
+.eye {
+
+width: 100%;
+
+height: 100%;
+
+object-fit: cover;
+
+display: block;
+
+filter: saturate(.88) contrast(1.03);
+
+}
+
+
+
+.hero-copy {
+
+order: 1;
+
+}
+
+
+
+.artist {
+
+font-size: clamp(42px, 7vw, 92px);
+
+line-height: .9;
+
+letter-spacing: -.045em;
+
+font-weight: 400;
+
+margin: 0 0 25px;
+
+}
+
+
+
+.release {
+
+color: var(--pink-soft);
+
+font-size: 13px;
+
+letter-spacing: .2em;
+
+text-transform: uppercase;
+
+margin-bottom: 10px;
+
+}
+
+
+
+.title {
+
+font-size: clamp(58px, 10vw, 132px);
+
+line-height: .82;
+
+letter-spacing: -.055em;
+
+font-weight: 400;
+
+margin: 0 0 34px;
+
+}
+
+
+
+.meta {
+
+color: var(--muted);
+
+font-size: 13px;
+
+}
+
+
+
+.section {
+
+border-top: 1px solid var(--line);
+
+padding: 80px 0;
+
+}
+
+
+
+.grid {
+
+display: grid;
+
+grid-template-columns: 170px 1fr;
+
+gap: 50px;
+
+}
+
+
+
+.label {
+
+color: var(--pink-soft);
+
+font-size: 11px;
+
+text-transform: uppercase;
+
+letter-spacing: .18em;
+
+}
+
+
+
+.tracks {
+
+border-top: 1px solid var(--line);
+
+}
+
+
+
+.track {
+
+display: grid;
+
+grid-template-columns: 55px 1fr auto;
+
+gap: 20px;
+
+align-items: center;
+
+min-height: 72px;
+
+border-bottom: 1px solid var(--line);
+
+font-size: 15px;
+
+}
+
+
+
+.track-no {
+
+color: var(--pink-soft);
+
+font-size: 12px;
+
+}
+
+
+
+.track-time {
+
+color: #77716c;
+
+font-size: 11px;
+
+}
+
+
+
+.about {
+
+max-width: 700px;
+
+font-size: clamp(20px, 2.6vw, 31px);
+
+line-height: 1.25;
+
+letter-spacing: -.015em;
+
+}
+
+
+
+.links {
+
+display: grid;
+
+grid-template-columns: repeat(4, 1fr);
+
+gap: 0;
+
+border-top: 1px solid var(--line);
+
+}
+
+
+
+.link {
+
+padding: 24px 0;
+
+border-bottom: 1px solid var(--line);
+
+color: var(--fg);
+
+font-size: 12px;
+
+letter-spacing: .14em;
+
+}
+
+
+
+.link:not(:last-child) {
+
+margin-right: 30px;
+
+}
+
+
+
+footer {
+
+padding: 45px 0 35px;
+
+display: flex;
+
+justify-content: space-between;
+
+color: #77716c;
+
+font-size: 10px;
+
+text-transform: uppercase;
+
+letter-spacing: .13em;
+
+}
+
+
+
+@media (max-width: 760px) {
+
+
+
+header {
+
+min-height: auto;
+
+padding: 90px 0 65px;
+
+}
+
+
+
+.topline {
+
+position: static;
+
+margin-bottom: 55px;
+
+}
+
+
+
+.hero {
+
+grid-template-columns: 1fr;
+
+gap: 42px;
+
+}
+
+
+
+.eyewrap {
+
+order: 1;
+
+aspect-ratio: 3 / 4;
+
+}
+
+
+
+.hero-copy {
+
+order: 2;
+
+}
+
+
+
+.grid {
+
+grid-template-columns: 1fr;
+
+gap: 28px;
+
+}
+
+
+
+.links {
+
+grid-template-columns: 1fr 1fr;
+
+}
+
+
+
+.link:not(:last-child) {
+
+margin-right: 0;
+
+}
+
+
+
+footer {
+
+display: block;
+
+}
+
+
+
+footer span {
+
+display: block;
+
+margin-bottom: 10px;
+
+}
+
+
+
+}
+
+
+
+</style>
+
 </head>
+
+
 
 <body>
 
-  <header class="wrap">
 
-    <div class="topline">
-      <span>NPTNNFRS</span>
-      <span>Argentina / 2026</span>
-    </div>
 
-    <div class="hero">
+<header class="wrap">
 
-      <div class="eyewrap">
-        <img
-          class="eye"
-          src="eye-collage.webp"
-          alt="NPTNNFRS editorial portrait artwork — BYE"
-        >
-      </div>
 
-      <div class="hero-copy">
 
-        <div class="release">EP / 2026</div>
+<div class="topline">
 
-        <h1 class="artist">NPTNNFRS</h1>
+<span>NPTNNFRS</span>
 
-        <h2 class="title">BYE</h2>
+<span>Argentina / 2026</span>
 
-        <div class="meta">
-          electronic music / producer / artist
-        </div>
+</div>
 
-      </div>
 
-    </div>
 
-  </header>
+<div class="hero">
 
-  <main class="wrap">
 
-    <section class="section">
 
-      <div class="grid">
+<div class="eyewrap">
 
-        <div class="label">Tracklist</div>
+<img
 
-        <div class="tracks">
+class="eye"
 
-          <div class="track">
-            <span class="track-no">01</span>
-            <span>01</span>
-            <span class="track-time"></span>
-          </div>
+src="eye-collage.webp"
 
-          <div class="track">
-            <span class="track-no">02</span>
-            <span>02</span>
-            <span class="track-time"></span>
-          </div>
+alt="NPTNNFRS editorial portrait artwork — BYE"
 
-          <div class="track">
-            <span class="track-no">03</span>
-            <span>03</span>
-            <span class="track-time"></span>
-          </div>
+>
 
-          <div class="track">
-            <span class="track-no">00</span>
-            <span>00 (bye)</span>
-            <span class="track-time"></span>
-          </div>
+</div>
 
-        </div>
 
-      </div>
 
-    </section>
+<div class="hero-copy">
 
-    <section class="section">
 
-      <div class="grid">
 
-        <div class="label">About</div>
+<div class="release">EP / 2026</div>
 
-        <div class="about">
-          NPTNNFRS is an independent electronic music project from Argentina exploring dark experimental techno, electronic pop, manipulated vocals, atmospheric textures and broken club rhythms.
-        </div>
 
-      </div>
 
-    </section>
+<h1 class="artist">NPTNNFRS</h1>
 
-    <section class="section">
 
-      <div class="grid">
 
-        <div class="label">Listen</div>
+<h2 class="title">BYE</h2>
 
-        <div class="links">
 
-          <a class="link" href="#" aria-label="SoundCloud">
-            SOUNDCLOUD ↗
-          </a>
 
-          <a class="link" href="#" aria-label="YouTube">
-            YOUTUBE ↗
-          </a>
+<div class="meta">
 
-          <a class="link" href="#" aria-label="Spotify">
-            SPOTIFY ↗
-          </a>
+electronic music / producer / artist
 
-          <a class="link" href="#" aria-label="Instagram">
-            INSTAGRAM ↗
-          </a>
+</div>
 
-        </div>
 
-      </div>
 
-    </section>
+</div>
 
-  </main>
 
-  <footer class="wrap">
 
-    <span>© 2026 NPTNNFRS</span>
+</div>
 
-    <span>
-      Produced / written / performed by NPTNNFRS
-    </span>
 
-  </footer>
+
+</header>
+
+
+
+<main class="wrap">
+
+
+
+<section class="section">
+
+
+
+<div class="grid">
+
+
+
+<div class="label">Tracklist</div>
+
+
+
+<div class="tracks">
+
+
+
+<div class="track">
+
+<span class="track-no">01</span>
+
+<span>01</span>
+
+<span class="track-time"></span>
+
+</div>
+
+
+
+<div class="track">
+
+<span class="track-no">02</span>
+
+<span>02</span>
+
+<span class="track-time"></span>
+
+</div>
+
+
+
+<div class="track">
+
+<span class="track-no">03</span>
+
+<span>03</span>
+
+<span class="track-time"></span>
+
+</div>
+
+
+
+<div class="track">
+
+<span class="track-no">00</span>
+
+<span>00 (bye)</span>
+
+<span class="track-time"></span>
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+<section class="section">
+
+
+
+<div class="grid">
+
+
+
+<div class="label">About</div>
+
+
+
+<div class="about">
+
+NPTNNFRS is an independent electronic music project from Argentina exploring dark experimental techno, electronic pop, manipulated vocals, atmospheric textures and broken club rhythms.
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+<section class="section">
+
+
+
+<div class="grid">
+
+
+
+<div class="label">Listen</div>
+
+
+
+<div class="links">
+
+
+
+<a class="link" href="#" aria-label="SoundCloud">
+
+SOUNDCLOUD ↗
+
+</a>
+
+
+
+<a class="link" href="#" aria-label="YouTube">
+
+YOUTUBE ↗
+
+</a>
+
+
+
+<a class="link" href="#" aria-label="Spotify">
+
+SPOTIFY ↗
+
+</a>
+
+
+
+<a class="link" href="#" aria-label="Instagram">
+
+INSTAGRAM ↗
+
+</a>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+</main>
+
+
+
+<footer class="wrap">
+
+
+
+<span>© 2026 NPTNNFRS</span>
+
+
+
+<span>
+
+Produced / written / performed by NPTNNFRS
+
+</span>
+
+
+
+</footer>
+
+
 
 </body>
+
 </html>
+
+
