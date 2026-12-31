@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -79,7 +78,7 @@
     body {
       margin: 0;
       background: #e8dadd;
-      color: #292326;
+      color: #413438;
       font-family: "Roboto", Helvetica, Arial, sans-serif;
       font-weight: 300;
       letter-spacing: 0.01em;
@@ -91,8 +90,10 @@
     }
 
     a:hover {
-      color: #a66f7c;
+      color: #a66f7d;
     }
+
+    /* MAIN CONTAINER */
 
     .site {
       width: 100%;
@@ -100,6 +101,8 @@
       margin: 0 auto;
       padding: 34px 52px 30px;
     }
+
+    /* HEADER */
 
     header {
       margin-bottom: 58px;
@@ -114,11 +117,13 @@
     }
 
     .project-name {
-      color: #a66f7c;
+      color: #a66f7d;
       font-size: 13px;
       letter-spacing: 0.08em;
       margin: 0;
     }
+
+    /* HERO */
 
     .hero {
       min-height: 70vh;
@@ -152,7 +157,7 @@
     }
 
     .hero-label {
-      color: #a66f7c;
+      color: #a66f7d;
       font-size: 14px;
       letter-spacing: 0.16em;
       margin-bottom: 40px;
@@ -171,20 +176,24 @@
       letter-spacing: 0.14em;
       text-transform: uppercase;
       padding-bottom: 8px;
-      border-bottom: 1px solid #a66f7c;
+      border-bottom: 1px solid #a66f7d;
     }
+
+    /* SECTIONS */
 
     section {
       margin-bottom: 105px;
     }
 
     .section-label {
-      color: #a66f7c;
+      color: #a66f7d;
       font-size: 12px;
       letter-spacing: 0.16em;
       text-transform: uppercase;
       margin-bottom: 32px;
     }
+
+    /* EP */
 
     .ep-link {
       display: flex;
@@ -201,84 +210,60 @@
     }
 
     .ep-title {
-      color: #a66f7c;
+      color: #a66f7d;
       font-size: 16px;
       letter-spacing: 0.05em;
     }
 
     .ep-arrow {
-      color: #292326;
+      color: #413438;
       font-size: 15px;
       margin-left: 4px;
     }
 
-    .ep-link:hover .ep-arrow {
-      color: #a66f7c;
-    }
+    /* ABOUT */
 
     .about-text {
       max-width: 850px;
       font-size: 18px;
-      line-height: 1.85;
+      line-height: 1.75;
       margin: 0;
-      color: #393034;
+      color: #413438;
+    }
+
+    /* PRODUCTION */
+
+    .production-content {
+      max-width: 900px;
     }
 
     .production-intro {
-      max-width: 900px;
       font-size: 18px;
-      line-height: 1.85;
-      color: #393034;
-      margin-bottom: 55px;
+      line-height: 1.75;
+      margin: 0 0 45px;
     }
 
-    .production-block {
-      max-width: 900px;
-      margin-bottom: 52px;
+    .production-item {
+      margin-bottom: 38px;
     }
 
-    .production-title {
-      color: #a66f7c;
+    .production-item h3 {
       font-size: 13px;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      margin-bottom: 20px;
       font-weight: 400;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #a66f7d;
+      margin: 0 0 15px;
     }
 
-    .production-text {
-      color: #393034;
+    .production-item p {
       font-size: 16px;
-      line-height: 1.9;
+      line-height: 1.8;
       margin: 0;
+      color: #413438;
     }
 
-    .track-section {
-      border-top: 1px solid rgba(65, 45, 52, 0.25);
-      padding-top: 40px;
-      margin-top: 65px;
-    }
-
-    .track-number {
-      color: #a66f7c;
-      font-size: 13px;
-      letter-spacing: 0.16em;
-      margin-bottom: 25px;
-    }
-
-    .track-heading {
-      font-size: 24px;
-      font-weight: 300;
-      letter-spacing: 0.04em;
-      margin-bottom: 30px;
-    }
-
-    .track-details {
-      color: #393034;
-      font-size: 15px;
-      line-height: 1.9;
-      max-width: 900px;
-    }
+    /* LISTEN */
 
     .listen-list {
       display: flex;
@@ -290,28 +275,32 @@
     .listen-link {
       font-size: 14px;
       letter-spacing: 0.04em;
-      color: #393034;
+      color: #413438;
     }
 
     .disabled {
-      color: #827879;
+      color: #927f83;
       cursor: default;
     }
 
     .disabled:hover {
-      color: #827879;
+      color: #927f83;
     }
+
+    /* FOOTER */
 
     footer {
       padding-top: 26px;
-      border-top: 1px solid rgba(65, 45, 52, 0.25);
+      border-top: 1px solid rgba(65, 52, 56, 0.2);
       display: flex;
       justify-content: space-between;
       gap: 30px;
       font-size: 10px;
-      color: #827879;
+      color: #927f83;
       letter-spacing: 0.05em;
     }
+
+    /* MOBILE */
 
     @media (max-width: 900px) {
 
@@ -382,11 +371,10 @@
       .about-text,
       .production-intro {
         font-size: 17px;
-        line-height: 1.8;
+        line-height: 1.7;
       }
 
-      .production-text,
-      .track-details {
+      .production-item p {
         font-size: 15px;
       }
 
@@ -407,6 +395,7 @@
         flex-direction: column;
         gap: 7px;
       }
+
     }
 
   </style>
@@ -416,9 +405,16 @@
 
   <div class="site">
 
+    <!-- HEADER -->
+
     <header>
-      <h1 class="artist-name">NPTNNFRS</h1>
-      <p class="project-name">nptnnfrs-bye (micro ep)</p>
+      <h1 class="artist-name">
+        NPTNNFRS
+      </h1>
+
+      <p class="project-name">
+        nptnnfrs-bye (micro ep)
+      </p>
     </header>
 
     <main>
@@ -428,15 +424,22 @@
       <section class="hero">
 
         <div class="hero-image">
+
+          <!-- MAIN IMAGE -->
+          <!-- The filename must match the uploaded file exactly. -->
+
           <img
-            src="NP-TNNFRS-Main.jpg?v=3"
+            src="NP-TNNFRS-Main.jpg?v=4"
             alt="NPTNNFRS — BYE"
           >
+
         </div>
 
         <div class="hero-copy">
 
-          <div class="hero-label">bye</div>
+          <div class="hero-label">
+            bye
+          </div>
 
           <div class="hero-title">
             ghosts crying on your shoulder
@@ -459,7 +462,9 @@
 
       <section>
 
-        <div class="section-label">EP</div>
+        <div class="section-label">
+          EP
+        </div>
 
         <a
           class="ep-link"
@@ -487,235 +492,97 @@
 
       <section>
 
-        <div class="section-label">ABOUT</div>
+        <div class="section-label">
+          ABOUT
+        </div>
 
         <p class="about-text">
-          NPTNNFRS is an independent electronic music project from Argentina exploring dark experimental techno, electronic pop, manipulated vocals, atmospheric textures and broken club rhythms.
-
-          BYE is a micro EP about absence, distortion and emotional residue — four fragments moving through dark club spaces, intimate voices and unstable rhythms.
-
-          A quiet study of what lingers when something is already gone.
+          NPTNNFRS is an independent electronic music project from Argentina exploring dark experimental techno, electronic pop, manipulated vocals, atmospheric textures and broken club rhythms. BYE is a micro EP about absence, distortion and emotional residue — four fragments moving through dark club spaces, intimate voices and unstable rhythms. A quiet study of what lingers when something is already gone.
         </p>
 
       </section>
 
-      <!-- PRODUCTION PROCESS -->
+      <!-- THE PRODUCTION -->
 
       <section>
 
-        <div class="section-label">THE PRODUCTION</div>
-
-        <p class="production-intro">
-          BYE explores the relationship between electronic rhythm, fragmented voices and emotional atmosphere. Rather than following a conventional song structure, the EP approaches sound as a material that can be stretched, interrupted, repeated, distorted and transformed.
-
-          The production moves between experimental techno, electronic pop and atmospheric sound design. Its identity is built through contrast: intimacy and aggression, repetition and instability, hypnotic movement and moments of suspension.
-        </p>
-
-        <div class="production-block">
-
-          <h2 class="production-title">01 / CONCEPT & SONIC IDENTITY</h2>
-
-          <p class="production-text">
-            The central idea behind BYE is the transformation of emotional material into electronic sound.
-
-            Voices, rhythms and textures are treated as fragments rather than fixed elements. The production does not aim to reproduce a conventional band arrangement. Instead, it creates an environment in which each sound can become part of the rhythm, atmosphere or emotional narrative.
-
-            The result is a dark and intimate electronic language: experimental, club-oriented, distorted and deliberately unstable.
-
-            The EP moves through a space between dark experimental techno and electronic pop, combining physical rhythmic structures with unusual vocal treatments and atmospheric layers.
-          </p>
-
+        <div class="section-label">
+          THE PRODUCTION
         </div>
 
-        <div class="production-block">
+        <div class="production-content">
 
-          <h2 class="production-title">02 / RHYTHM & PERCUSSION</h2>
-
-          <p class="production-text">
-            Rhythm is one of the main structural elements of the project.
-
-            The percussion is designed to create movement through contrast, repetition and changing density. Rather than relying on a large number of conventional drum elements, the production explores the relationship between a central kick and individual percussive voices.
-
-            The kick provides weight and gravity. Toms introduce movement, interruption and a more unpredictable rhythmic character.
-
-            This approach allows the groove to remain minimal while still developing tension and intensity. Small changes in the placement and interaction of sounds become important structural events.
-
-            The rhythm is not simply a repetitive loop: it behaves as a changing system in which each element has its own function.
+          <p class="production-intro">
+            The sound of NPTNNFRS is built around the tension between physical rhythm, manipulated voices and atmospheric distortion. The production explores the space between experimental electronic music, dark club structures and electronic pop, using sound as both a compositional element and an expressive material.
           </p>
 
-        </div>
+          <div class="production-item">
 
-        <div class="production-block">
+            <h3>Concept &amp; Sonic Identity</h3>
 
-          <h2 class="production-title">03 / VOCAL MANIPULATION</h2>
+            <p>
+              The project approaches electronic music through an intimate and experimental perspective. Its sonic identity combines dark textures, fragmented vocal material, unstable rhythms and carefully constructed atmospheres. The intention is to create something hypnotic and emotionally charged, balancing unease with movement, delicacy with aggression.
+            </p>
 
-          <p class="production-text">
-            The voice is treated as both a human presence and an electronic instrument.
+          </div>
 
-            Vocal recordings are fragmented, repeated, reversed, stretched and altered in pitch. Short phrases can become rhythmic gestures, atmospheric textures or melodic fragments.
+          <div class="production-item">
 
-            The production explores the tension between recognizable language and abstraction. Some words remain understandable, while others dissolve into processed material.
+            <h3>Rhythm &amp; Percussion</h3>
 
-            Fragments such as “me ahogo” and “ni pensar” become part of the sonic architecture rather than functioning only as conventional lyrics.
+            <p>
+              Rhythm is treated as a central compositional element. The interaction between kick and toms creates a physical pulse that feels heavy and restrained while allowing an internal sense of movement and acceleration. Rather than relying on constant density, the percussion develops through repetition, gaps, interruptions and changes in emphasis. Space is an essential part of the groove.
+            </p>
 
-            Repetition and transformation allow the voice to move between intimacy, distance and distortion. The result is a vocal identity that feels personal but also ghostly, fragmented and unstable.
-          </p>
+          </div>
 
-        </div>
+          <div class="production-item">
 
-        <div class="production-block">
+            <h3>Vocal Manipulation</h3>
 
-          <h2 class="production-title">04 / TEXTURE & ATMOSPHERE</h2>
+            <p>
+              The voice is used as both a human presence and a source of sound material. Fragments are cut, stretched, reversed, repeated and transformed through processing. Words can become rhythmic gestures, textures or partially obscured emotional signals. The contrast between recognizable phrases and abstract vocal fragments creates an unstable relationship between language and sound.
+            </p>
 
-          <p class="production-text">
-            Atmospheric elements are used to create depth and a sense of psychological space.
+          </div>
 
-            The sound design combines processed recordings, electronic layers and manipulated vocal material. These elements do not always occupy the foreground. Some appear briefly, disappear or remain partially obscured by the rhythmic structure.
+          <div class="production-item">
 
-            The intention is to create an atmosphere that feels dark and immersive without becoming excessively theatrical.
+            <h3>Texture &amp; Atmosphere</h3>
 
-            Distortion, filtering, repetition and spatial effects contribute to a sonic environment in which sounds can feel close, distant, fragile or aggressive.
+            <p>
+              Atmospheric layers and processed sounds contribute to a dark, intimate and slightly uncanny environment. Distortion, filtering, spatial effects and changes in texture are used to shape the perception of depth and distance. The objective is not simply to create a dark sound, but to give each element a particular emotional and physical presence.
+            </p>
 
-            The aesthetic is deliberately located between the macabre and the intimate: dark without becoming grotesque, experimental without losing its emotional dimension.
-          </p>
+          </div>
 
-        </div>
+          <div class="production-item">
 
-        <div class="production-block">
+            <h3>Arrangement &amp; Development</h3>
 
-          <h2 class="production-title">05 / ARRANGEMENT & DEVELOPMENT</h2>
+            <p>
+              Arrangements develop through the gradual appearance and disappearance of elements. Repetition establishes a hypnotic foundation, while small variations create tension and movement. Changes in density, percussion patterns and vocal fragments allow the music to evolve without depending on conventional structural formulas.
+            </p>
 
-          <p class="production-text">
-            The arrangements develop through changes in density and the interaction between elements.
+          </div>
 
-            Instead of relying exclusively on conventional verse-and-chorus structures, the music uses repetition, subtraction, transitions and the gradual introduction of new rhythmic or atmospheric details.
+          <div class="production-item">
 
-            Elements can disappear to create space, return with greater intensity or change their function as the track progresses.
+            <h3>Production Philosophy</h3>
 
-            Silence and reduction are also part of the composition. Removing a central rhythmic element can expose the movement of another sound and change the listener's perception of the groove.
+            <p>
+              The production process prioritizes experimentation, sound design and the relationship between rhythm and atmosphere. Elements are selected according to their character and expressive potential rather than their conventional function. The result aims to remain eccentric and unpredictable while maintaining a carefully controlled sonic identity.
+            </p>
 
-            This approach creates a sense of continuous transformation while preserving the hypnotic quality of repetition.
-          </p>
+          </div>
 
-        </div>
+          <div class="production-item">
 
-        <div class="production-block">
+            <h3>Track 01</h3>
 
-          <h2 class="production-title">06 / PRODUCTION PHILOSOPHY</h2>
-
-          <p class="production-text">
-            BYE is built around an experimental approach to electronic music production.
-
-            Sound is approached as something flexible: a voice can become percussion, a rhythmic element can become an atmospheric gesture, and a simple loop can develop into a complex structure through subtle changes.
-
-            The project combines a sound-design-oriented mindset with a strong interest in club rhythms and emotional expression.
-
-            The intention is not to make every element sound conventional or predictable. Instead, the production embraces irregularity, sonic contrast and the expressive potential of manipulated material.
-
-            BYE exists between the physical and the emotional: music designed to move while retaining a sense of fragility, tension and disorientation.
-          </p>
-
-        </div>
-
-        <!-- TRACK 01 -->
-
-        <div class="track-section">
-
-          <div class="track-number">TRACK 01</div>
-
-          <h2 class="track-heading">Rhythmic structure & sound design</h2>
-
-          <div class="track-details">
-
-            <div class="production-block">
-
-              <h3 class="production-title">TEMPO & FOUNDATION</h3>
-
-              <p class="production-text">
-                Track 01 is built around a tempo of 65 BPM.
-
-                This slower pulse creates a heavy rhythmic foundation while allowing the internal movement of the percussion to feel more frenetic.
-
-                The track explores the contrast between a slow underlying tempo and a much more active rhythmic perception.
-
-                The kick functions as the central source of weight. It establishes the physical foundation of the composition and gives the other rhythmic elements a point of reference.
-              </p>
-
-            </div>
-
-            <div class="production-block">
-
-              <h3 class="production-title">KICK & TWO-TOM INTERACTION</h3>
-
-              <p class="production-text">
-                The rhythmic core is based on a kick and two toms.
-
-                The kick provides gravity and a sense of forward movement. The two toms introduce a more playful and unpredictable rhythmic dialogue.
-
-                Their relationship is not based on simply repeating the same pattern. One tom establishes a rhythmic gesture, while the second can enter in the spaces between its hits.
-
-                This creates a sense of conversation, interruption and pursuit.
-
-                The arrangement preserves space between the elements. The intensity comes from the density and timing of rhythmic events rather than from filling every available space.
-
-                When the kick disappears toward the ending, the two toms become more exposed. Their interaction feels lighter and more playful, revealing another dimension of the same rhythmic material.
-              </p>
-
-            </div>
-
-            <div class="production-block">
-
-              <h3 class="production-title">VOCAL MATERIAL</h3>
-
-              <p class="production-text">
-                The vocal material includes fragments such as “me ahogo” and “ni pensar”.
-
-                These phrases are manipulated through cutting, stretching, reversing, pitch changes and repetition.
-
-                The voice is not treated exclusively as a traditional lead vocal. It becomes part of the rhythmic and atmospheric structure.
-
-                Some fragments retain their original linguistic identity, while others become almost unrecognizable through processing.
-
-                This creates a tension between the human character of the recording and its transformation into electronic sound.
-              </p>
-
-            </div>
-
-            <div class="production-block">
-
-              <h3 class="production-title">STRUCTURAL DEVELOPMENT</h3>
-
-              <p class="production-text">
-                The track develops through several changes in density.
-
-                The opening introduces the sonic materials and establishes an atmosphere of expectation.
-
-                As the rhythmic pulse becomes more defined, additional elements begin to appear and the hypnotic character of the track becomes more evident.
-
-                The central section develops the relationship between the kick and toms, creating a heavier and more continuous groove.
-
-                A later reduction in density creates a moment of suspension and prepares the listener for a more intense passage.
-
-                The final development increases the interaction between the rhythmic elements. Toward the ending, the kick can disappear, leaving the toms exposed and creating a more playful closing gesture.
-              </p>
-
-            </div>
-
-            <div class="production-block">
-
-              <h3 class="production-title">SONIC INTENTION</h3>
-
-              <p class="production-text">
-                Track 01 combines hypnosis and aggression without relying on a conventional high-energy arrangement.
-
-                Its identity comes from the contrast between the slow tempo, the weight of the kick, the irregular movement of the toms and the fragmented vocal material.
-
-                The atmosphere is eerie, dark and macabre without becoming grotesque.
-
-                The result is a rhythmic structure that feels simultaneously heavy, intimate, playful and unsettling.
-              </p>
-
-            </div>
+            <p>
+              Built around a slow 65 BPM pulse, Track 01 explores the contrast between weight and movement. The kick establishes a sense of gravity, while two toms introduce a changing rhythmic dialogue. Their patterns create movement through alternation, interruption and carefully placed spaces. The vocal fragments “me ahogo” and “ni pensar” are transformed into rhythmic and atmospheric material through cutting, stretching, reversing and repetition. The arrangement gradually increases its intensity without abandoning its underlying pulse, allowing the final percussion passages to expose a more playful and unexpected side of the rhythm.
+            </p>
 
           </div>
 
@@ -727,7 +594,9 @@
 
       <section>
 
-        <div class="section-label">LISTEN</div>
+        <div class="section-label">
+          LISTEN
+        </div>
 
         <div class="listen-list">
 
@@ -781,9 +650,13 @@
 
     <footer>
 
-      <div>© 2026 NPTNNFRS</div>
+      <div>
+        © 2026 NPTNNFRS
+      </div>
 
-      <div>Produced / written / performed by NPTNNFRS</div>
+      <div>
+        Produced / written / performed by NPTNNFRS
+      </div>
 
     </footer>
 
